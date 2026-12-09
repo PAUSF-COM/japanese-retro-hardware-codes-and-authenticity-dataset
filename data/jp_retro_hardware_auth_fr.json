@@ -1,0 +1,237 @@
+{
+  "metadata": {
+    "title": "Japanese Retro Hardware Model Codes & Authenticity Dataset",
+    "license": "CC-BY-4.0",
+    "language": "fr",
+    "version": "1.0.0",
+    "source_url": "https://quedejapon.com/blogs/japanese-retro-gaming/how-to-identify-real-vs-fake-japanese-game-cartridges",
+    "total_rows": 24,
+    "fields": [
+      "model_code",
+      "name",
+      "release_year",
+      "category",
+      "authentic_markers",
+      "fake_or_defect_red_flags",
+      "quedejapon_collection_url"
+    ]
+  },
+  "items": [
+    {
+      "model_code": "HVC-001",
+      "name": "Nintendo Family Computer (Famicom)",
+      "release_year": "1983",
+      "category": "Console",
+      "authentic_markers": "Marque rouge-blanc, contrôles câblés (Microphone sur P2), fréquence RF 95/96, timbre Nintendo gravé.",
+      "fake_or_defect_red_flags": "Marques jaunes de Famiclone, contrôles détachables, prise standard 9V avec contact positif au centre, police incorrecte.",
+      "quedejapon_collection_url": "https://quedejapon.com/collections/famicom-videojuegos"
+    },
+    {
+      "model_code": "HVC-101",
+      "name": "Nintendo AV Famicom (New Famicom)",
+      "release_year": "1993",
+      "category": "Console",
+      "authentic_markers": "Contrôles en forme de chien, port audio-multi, étiquette de base crispée HVC-101 avec numéro de série Hxxxx.",
+      "fake_or_defect_red_flags": "Modifications audio-to-RCA non officielles collées à l'intérieur, manque de marques HVC-102 sur les contrôles en forme de chien.",
+      "quedejapon_collection_url": "https://quedejapon.com/collections/famicom-videojuegos"
+    },
+    {
+      "model_code": "HVC-022",
+      "name": "Nintendo Famicom Disk System",
+      "release_year": "1986",
+      "category": "Addon",
+      "authentic_markers": "Adaptateur RAM HVC-023 + drive de disque rapide Mitsumi avec étiquette de puissance HVC-025.",
+      "fake_or_defect_red_flags": "Bande de drive de disque original cassée (Erreur 22/27), poulies de batterie rouillées.",
+      "quedejapon_collection_url": "https://quedejapon.com/collections/famicom-disk"
+    },
+    {
+      "model_code": "AN-500B",
+      "name": "Sharp Twin Famicom (Black / Red)",
+      "release_year": "1986",
+      "category": "Console",
+      "authentic_markers": "Sharp + co-marque Nintendo, emplacement de cartouche + système d'intégration de disque, prises RCA arrière.",
+      "fake_or_defect_red_flags": "Bretelles tierces causant l'Erreur 27, vis de couvercle collées, dommages à la puissance de 5V non OEM.",
+      "quedejapon_collection_url": "https://quedejapon.com/collections/twin-famicom-sharp"
+    },
+    {
+      "model_code": "SHVC-001",
+      "name": "Nintendo Super Famicom",
+      "release_year": "1990",
+      "category": "Console",
+      "authentic_markers": "Étiquette de série Jxxxx, PCB Nintendo 1CHIP/2CHIP, tabouret de retrait multiregion japonais gris.",
+      "fake_or_defect_red_flags": "Recapacité mal faite ou jaunie de reproduction de la coquille avec lettres mal alignées.",
+      "quedejapon_collection_url": "https://quedejapon.com/collections/super-famicom"
+    },
+    {
+      "model_code": "SHVC-101",
+      "name": "Nintendo Super Famicom Jr.",
+      "release_year": "1998",
+      "category": "Console",
+      "authentic_markers": "Coquille compacte ronde, sortie audio-composite unique sauf modification RGB, numéro de série S1xxxxx.",
+      "fake_or_defect_red_flags": "Coquilles de reproduction ou PCB non vérifiées vendues comme authentiques SHVC-101.",
+      "quedejapon_collection_url": "https://quedejapon.com/collections/super-famicom"
+    },
+    {
+      "model_code": "NUS-001",
+      "name": "Nintendo 64 (Japan)",
+      "release_year": "1996",
+      "category": "Console",
+      "authentic_markers": "Étiquette de série NUJxxxxxxxx, tabourets de retrait région japonais, jumper Pak original NUS-008.",
+      "fake_or_defect_red_flags": "Échanges de moitiés de coquille US/PAL ou jumper Pak aftermarket causant pas démarrage.",
+      "quedejapon_collection_url": "https://quedejapon.com/collections/nintendo-64"
+    },
+    {
+      "model_code": "DOL-001",
+      "name": "Nintendo GameCube (Japan)",
+      "release_year": "2001",
+      "category": "Console",
+      "authentic_markers": "Sortie audio numérique + sortie audio analogique + port série 2 sur les premiers modèles, BIOS japonais NTSC-J.",
+      "fake_or_defect_red_flags": "Bridges de soldage de changement de région mal réalisés ou échange de moitié de boîtier PAL.",
+      "quedejapon_collection_url": "https://quedejapon.com/collections/gamecube-videojuegos"
+    },
+    {
+      "model_code": "DMG-01",
+      "name": "Nintendo Game Boy (Original)",
+      "release_year": "1989",
+      "category": "Handheld",
+      "authentic_markers": "Compartment de 4 batteries, étiquette de marque Dot Matrix Stereo crispée, vis à triangle original.",
+      "fake_or_defect_red_flags": "Coquilles IPS aftermarket avec répliques de coquilles brillantes et lentilles LCD non OEM.",
+      "quedejapon_collection_url": "https://quedejapon.com/collections/game-boy-3"
+    },
+    {
+      "model_code": "MGB-001",
+      "name": "Nintendo Game Boy Pocket",
+      "release_year": "1996",
+      "category": "Handheld",
+      "authentic_markers": "2 batteries AAA, écran monochrome FSTN acéré, étiquette de code-barres japonais Mxxxxxxxx.",
+      "fake_or_defect_red_flags": "Boule de polariseur endommagée ('cercle de brûlure du soleil') cachée sous verre de remplacement frais.",
+      "quedejapon_collection_url": "https://quedejapon.com/collections/game-boy-3"
+    },
+    {
+      "model_code": "CGB-001",
+      "name": "Nintendo Game Boy Color",
+      "release_year": "1998",
+      "category": "Handheld",
+      "authentic_markers": "Transmetteur IR en haut de la fenêtre, police de caractères courbe de la boîte de jeu GAME BOY COLOR, numéro de série Cxxxxxxxx.",
+      "fake_or_defect_red_flags": "Conceaux de réparation sur le marché avec un 'COMM.' en mousse floue ou étiquette de batterie déformée.",
+      "quedejapon_collection_url": "https://quedejapon.com/collections/game-boy-color-videojuegos"
+    },
+    {
+      "model_code": "AGB-001",
+      "name": "Nintendo Game Boy Advance",
+      "release_year": "2001",
+      "category": "Handheld",
+      "authentic_markers": "PCB AGB-CPU à 32 pines ou 40 pines, étiquette de série OEM AJxxxxxxxx, bouchons latéraux OEM.",
+      "fake_or_defect_red_flags": "Ressels IPS de clone de bootleg manquant de l'encre gravée authenticement de la logo Nintendo.",
+      "quedejapon_collection_url": "https://quedejapon.com/collections/game-boy-4"
+    },
+    {
+      "model_code": "AGS-001",
+      "name": "Nintendo Game Boy Advance SP",
+      "release_year": "2003",
+      "category": "Handheld",
+      "authentic_markers": "Écran lumineux AGS-001 (ou écran lumineux AGS-101), cliquetis exacts de la visse de la visse de batterie, visse de batterie OEM.",
+      "fake_or_defect_red_flags": "Ressels de reproduction de faible qualité en plastique brillant cassants, étiquette de spécifications arrière falsifiée floue.",
+      "quedejapon_collection_url": "https://quedejapon.com/collections/game-boy-4"
+    },
+    {
+      "model_code": "HAA-2510",
+      "name": "Sega Mega Drive 1 (Japan)",
+      "release_year": "1988",
+      "category": "Console",
+      "authentic_markers": "Lettres '16-BIT' en or, bouton Reset bleu, curseur de volume de haut-parleur avant, synthétiseur FM YM2612.",
+      "fake_or_defect_red_flags": "Boards de clone AtGames ou écrans de clone japonais avec manque de TMSS/Yamaha.",
+      "quedejapon_collection_url": "https://quedejapon.com/collections/sega-megadrive"
+    },
+    {
+      "model_code": "HAA-2502",
+      "name": "Sega Mega Drive 2 (Japan)",
+      "release_year": "1993",
+      "category": "Console",
+      "authentic_markers": "Accent Reset/Power en rouge, prise Mini-DIN stereo AV à 9 pines, empreinte carrée compacte.",
+      "fake_or_defect_red_flags": "Câbles Mega Drive 1 à 8 pines forcé ou clones audio VA4 mauvaises.",
+      "quedejapon_collection_url": "https://quedejapon.com/collections/sega-megadrive"
+    },
+    {
+      "model_code": "HST-3200",
+      "name": "Sega Saturn (Gray / White JP)",
+      "release_year": "1994",
+      "category": "Console",
+      "authentic_markers": "Architecture dual SH-2, trapdoor arrière pour VCD, écran de démarrage BIOS japonais, boutons ovales/rondes.",
+      "fake_or_defect_red_flags": "Batterie CR2032 endommagée avec corrosion qui s'étend sur les traces de l'oscillateur de l'horloge arrière.",
+      "quedejapon_collection_url": "https://quedejapon.com/collections/sega-saturn"
+    },
+    {
+      "model_code": "HKT-3000",
+      "name": "Sega Dreamcast (Japan)",
+      "release_year": "1998",
+      "category": "Console",
+      "authentic_markers": "Logo en spirale orange, 'VA0/VA1' cercle de numéro près du code-barres (vérification de support MIL-CD).",
+      "fake_or_defect_red_flags": "Boards VA2 ne lisant pas les sauvegardes GD-ROM/MIL-CD ou échange de logos de couvercle orange/violet.",
+      "quedejapon_collection_url": "https://quedejapon.com/collections/dreamcast"
+    },
+    {
+      "model_code": "PI-TG001",
+      "name": "NEC PC Engine (White)",
+      "release_year": "1987",
+      "category": "Console",
+      "authentic_markers": "Corps carré blanc compact, slot HuCard, bus externe rear 64 pines, sortie RF Ch 95/96.",
+      "fake_or_defect_red_flags": "Régulateur 7805 brûlé en utilisant un alimentation centrale-positive 9V incorrecte.",
+      "quedejapon_collection_url": "https://quedejapon.com/collections/pc-engine-videojuegos"
+    },
+    {
+      "model_code": "PI-TG8",
+      "name": "NEC PC Engine Duo / Duo-R",
+      "release_year": "1991",
+      "category": "Console",
+      "authentic_markers": "HuCard + Super CD-ROM2 intégrés, entrée centrale-positive 9V du NEC Avenue PAD-129.",
+      "fake_or_defect_red_flags": "Capacitances SMD endommagées à l'intérieur des unités Duo noirs mangant les traces audio/CD-ROM.",
+      "quedejapon_collection_url": "https://quedejapon.com/collections/pc-engine-videojuegos"
+    },
+    {
+      "model_code": "NEO-0",
+      "name": "SNK Neo Geo AES (Japan)",
+      "release_year": "1990",
+      "category": "Console",
+      "authentic_markers": "Embossage 'PRO-GEAR SPEC' en or, boîte avec foamiage de caoutchouc correspondant à la série, révision 5V (PRO-POW) vs 9V (PRO-POW3).",
+      "fake_or_defect_red_flags": "Ressels de conversion MVS-to-AES de clone ou mauvaise alimentation 9V dans le board 5V.",
+      "quedejapon_collection_url": "https://quedejapon.com/collections/neo-geo-console"
+    },
+    {
+      "model_code": "SCPH-1000",
+      "name": "Sony PlayStation 1 (Japan)",
+      "release_year": "1994",
+      "category": "Console",
+      "authentic_markers": "Marqueurs d'authenticité : Jacks originaux RCA + S-Video à l'arrière (SCPH-1000) ou Multi-AV à SCPH-5500/7000.",
+      "fake_or_defect_red_flags": "Sled laser usé KSM-440ACM ne lisant que de dos, visseuse de disque dégagée.",
+      "quedejapon_collection_url": "https://quedejapon.com/collections/ps1"
+    },
+    {
+      "model_code": "SCPH-10000",
+      "name": "Sony PlayStation 2 Fat (Japan)",
+      "release_year": "2000",
+      "category": "Console",
+      "authentic_markers": "Lancement 2000 japonais PS2, slot PCMCIA externe + BIOS du disque d'utility, verrouillage NTSC-J.",
+      "fake_or_defect_red_flags": "Diode laser morte KHS-400B incapable de lire des disques bleus ou des DVD en double couche.",
+      "quedejapon_collection_url": "https://quedejapon.com/collections/play-station-2"
+    },
+    {
+      "model_code": "PCH-2000",
+      "name": "Sony PS Vita Slim (Japan)",
+      "release_year": "2013",
+      "category": "Handheld",
+      "authentic_markers": "Port micro-USB, mémoire interne de 1GB, jeux multi-régions, exclusifs japonais mate/two-tone.",
+      "fake_or_defect_red_flags": "Manquants de manettes non-OEM ou touchpads arrière gravement abîmés.",
+      "quedejapon_collection_url": "https://quedejapon.com/collections/ps-vita"
+    },
+    {
+      "model_code": "SDBH-BANDAI",
+      "name": "Super Dragon Ball Heroes Cards (SDBH)",
+      "release_year": "2015",
+      "category": "Carddass",
+      "authentic_markers": "Carte de Bandai Japan de qualité supérieure, micro-embossage en plastique, textures gravées SEC/UR, codes de jeu BM/UGM/MM.",
+      "fake_or_defect_red_flags": "Imprimés de pointillés flous, revêtement de papier peint en arc-en-ciel plat, manque de la mention de droits d'auteur de Bandai/Bird Studio.",
+      "quedejapon_collection_url": "https://quedejapon.com/collections/dragon-ball-2"
+    }
+  ]
+}
