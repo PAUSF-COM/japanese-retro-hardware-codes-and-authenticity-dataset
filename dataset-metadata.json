@@ -1,0 +1,17 @@
+{
+  "title": "Japanese Retro Hardware Codes & Auth Dataset",
+  "id": "quedejapon/japanese-retro-hardware-codes-and-authenticity-dataset",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "retro-gaming",
+    "hardware-specifications",
+    "authenticity",
+    "nintendo",
+    "sega"
+  ],
+  "description": "24 official Japanese console, handheld & SDBH card codes + counterfeit checks. Source: https://quedejapon.com/blogs/japanese-retro-gaming/how-to-identify-real-vs-fake-japanese-game-cartridges"
+}
